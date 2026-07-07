@@ -12,3 +12,11 @@ Note: this chip isn't widely available yet, but the symbol and footprint are rea
 ## Usage
 
 Add this repo as a library in KiCad (Preferences > Manage Symbol Libraries / Manage Footprint Libraries), pointing at the `.kicad_sym` file and the `footprint` folder.
+
+## Preview
+
+### Schematic symbol
+![Schematic](schematic.png)
+
+### Footprint
+![Footprint](footprint.png)
